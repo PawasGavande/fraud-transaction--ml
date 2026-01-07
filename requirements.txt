@@ -1,0 +1,11 @@
+pandas → data loading, cleaning, preprocessing
+
+numpy → numerical operations
+
+matplotlib → plots (ROC curve, feature importance)
+
+seaborn → statistical visualizations (EDA, heatmaps)
+
+scikit-learn → ML models, metrics, train-test split
+
+jupyter → running the .ipynb notebook
